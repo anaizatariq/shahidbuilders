@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" role="img" aria-label="Shahid Builders">
+  <defs>
+    <linearGradient id="dGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5D98C"/>
+      <stop offset="100%" stop-color="#C8922A"/>
+    </linearGradient>
+    <linearGradient id="dNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B5BA8"/>
+      <stop offset="100%" stop-color="#1B3A6B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Gold accent bar on left -->
+  <rect x="0" y="8" width="4" height="54" fill="url(#dGold)" rx="1"/>
+
+  <!-- Navy icon block -->
+  <rect x="8" y="8" width="54" height="54" fill="url(#dNavy)" rx="2"/>
+
+  <!-- Subtle diagonal -->
+  <line x1="8" y1="62" x2="62" y2="8" stroke="rgba(245,217,140,0.1)" stroke-width="18"/>
+
+  <!-- S letter -->
+  <text x="35" y="48" font-family="Georgia, serif" font-size="32" font-weight="700"
+        fill="#ffffff" text-anchor="middle" letter-spacing="-1">S</text>
+
+  <!-- Gold bottom accent -->
+  <rect x="8" y="58" width="54" height="3" fill="url(#dGold)" rx="1"/>
+
+  <!-- Company Name: white on dark bg -->
+  <text x="76" y="33"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="20"
+    font-weight="700"
+    fill="#ffffff"
+    letter-spacing="2">SHAHID BUILDERS</text>
+
+  <!-- Gold divider -->
+  <line x1="76" y1="39" x2="338" y2="39" stroke="url(#dGold)" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- Sub: Private Limited -->
+  <text x="76" y="54"
+    font-family="'Arial', sans-serif"
+    font-size="9"
+    font-weight="400"
+    fill="rgba(255,255,255,0.55)"
+    letter-spacing="4">PRIVATE  LIMITED</text>
+
+  <!-- Gold est -->
+  <text x="76" y="63"
+    font-family="'Arial', sans-serif"
+    font-size="7.5"
+    fill="#E8B84A"
+    letter-spacing="2">EST. 1985</text>
+</svg>

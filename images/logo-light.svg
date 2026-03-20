@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" role="img" aria-label="Shahid Builders">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8B84A"/>
+      <stop offset="100%" stop-color="#C8922A"/>
+    </linearGradient>
+    <linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B3A6B"/>
+      <stop offset="100%" stop-color="#0F2547"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon mark: stylised S+B monogram inside a shield/hex shape -->
+  <!-- Gold accent bar on left -->
+  <rect x="0" y="8" width="4" height="54" fill="url(#gGold)" rx="1"/>
+
+  <!-- Navy background square -->
+  <rect x="8" y="8" width="54" height="54" fill="url(#gNavy)" rx="2"/>
+
+  <!-- Gold diagonal accent line inside icon -->
+  <line x1="8" y1="62" x2="62" y2="8" stroke="rgba(232,184,74,0.12)" stroke-width="18"/>
+
+  <!-- White S letter -->
+  <text x="35" y="48" font-family="Georgia, serif" font-size="32" font-weight="700"
+        fill="#ffffff" text-anchor="middle" letter-spacing="-1">S</text>
+
+  <!-- Gold bottom rule on icon -->
+  <rect x="8" y="58" width="54" height="3" fill="url(#gGold)" rx="1"/>
+
+  <!-- Company Name: SHAHID BUILDERS -->
+  <text x="76" y="33"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="20"
+    font-weight="700"
+    fill="#1B3A6B"
+    letter-spacing="2">SHAHID BUILDERS</text>
+
+  <!-- Gold divider line under company name -->
+  <line x1="76" y1="39" x2="338" y2="39" stroke="url(#gGold)" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Sub text: Private Limited -->
+  <text x="76" y="54"
+    font-family="'Arial', sans-serif"
+    font-size="9"
+    font-weight="400"
+    fill="#1B3A6B"
+    letter-spacing="4"
+    opacity="0.75">PRIVATE  LIMITED</text>
+
+  <!-- Tiny est. year -->
+  <text x="76" y="63"
+    font-family="'Arial', sans-serif"
+    font-size="7.5"
+    fill="#C8922A"
+    letter-spacing="2"
+    opacity="0.85">EST. 1985</text>
+</svg>
